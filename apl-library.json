@@ -1,20 +1,20 @@
 {
-  "name": "jupyterlab_git",
-  "package": "jupyterlab_git",
-  "version": "1.0.0",
-  "title": "مكتبة jupyterlab_git — مكتبة jupyterlab_git للغة APL للغة APL",
-  "description": "مكتبة jupyterlab_git للغة APL. كلمات عربية للغة APL تلف حزمة jupyterlab_git.",
-  "entry": "jupyterlab_git_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jupyterlab_git"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jupyterlab_git"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jupyterlab_git"
+ "name": "jupyterlab_git",
+ "package": "jupyterlab_git",
+ "version": "1.0.0",
+ "title": "مكتبة jupyterlab_git للغة APL",
+ "description": "مكتبة jupyterlab_git للغة APL. كلمات عربية للغة APL تلف حزمة jupyterlab_git.",
+ "entry": "jupyterlab_git_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jupyterlab_git"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jupyterlab_git"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jupyterlab_git"
 }
