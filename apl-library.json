@@ -3,7 +3,7 @@
  "package": "jupyterlab_git",
  "version": "1.0.0",
  "title": "مكتبة jupyterlab_git للغة APL",
- "description": "مكتبة jupyterlab_git للغة APL. كلمات عربية للغة APL تلف حزمة jupyterlab_git.",
+ "description": "التحكم بإصدارات Git داخل JupyterLab بأسماء عربية: إضافة الملفات غير المتعقّبة وإدارتها.",
  "entry": "jupyterlab_git_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
