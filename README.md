@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة jupyterlab_git للغة APL
 
 مكتبة jupyterlab_git للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jupyterlab_git`.
